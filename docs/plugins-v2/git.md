@@ -1066,6 +1066,11 @@ flows:
 The `createAppToken` action can be used to generate an access token from a GitHub
 App installation.
 
+**`createAppToken` Parameters:**
+
+- `org`: name of GitHub organization.
+- `repo`: name of GitHub repository.
+
 **`createAppToken` Returned Fields:**
 
 - `token` - the access token.
@@ -1079,6 +1084,8 @@ flows:
         apiUrl: "https://github.example.com/api/v3"
         auth:
           appInstallationSecret: { org: "my-org", name: "my-github-app-secret" }
+        org: "myGitHubOrg"
+        repo: "myGitHubRepo"
       out: gitHubOut
       
     # Can be used with other tasks and scripts
